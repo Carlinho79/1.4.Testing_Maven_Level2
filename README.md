@@ -95,6 +95,7 @@ nivel1_junit_maven/
 ````
 
 ## 👩‍💻 Autor
-Nom: Carlos Alberto Garzón Bedoya
-Curs: Java Backend - IT Academy
-Sprint: 1. Tasca 4 — Testing
+**Nom:** *Carlos Alberto Garzón Bedoya*  
+**Curs:** Java Backend - IT Academy  
+**Sprint:** 1. Tasca 4 — Testing
+
